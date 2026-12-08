@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
 
-  <link rel="stylesheet" href="style.css?v=9">
+  <link rel="stylesheet" href="style.css?v=11">
   <script src="script.js?v=3" defer></script>
 </head>
 
@@ -191,7 +191,8 @@
 
     <!-- ============================= PROJECTS =============================
          To add a project: copy one <li class="project"> ... </li> block,
-         then change the icon, name, description and links. -->
+         then change both pictures (icon + faint watermark), name, tag,
+         description, meta and links. -->
     <section class="projects" id="projects" tabindex="-1" aria-labelledby="projects-title">
 
       <h2 class="section-title" id="projects-title">Projects</h2>
@@ -200,16 +201,21 @@
 
         <!-- DOUBLETAKE -->
         <li class="project">
+          <img class="project__art" src="doubletake.webp" alt="" width="1536" height="1024" decoding="async">
           <span class="project__icon" aria-hidden="true"><img src="doubletake.webp" alt="" width="1536" height="1024" decoding="async"></span>
           <div class="project__body">
-            <h3 class="project__name">DoubleTake</h3>
+            <div class="project__head">
+              <h3 class="project__name">DoubleTake</h3>
+              <span class="project__tag">Chrome extension</span>
+            </div>
             <p class="project__desc">A Chrome extension that puts you and a friend on one camera for OmeTV.</p>
+            <p class="project__meta"><span>Free</span><span>12 layouts</span><span>No sign-up</span></p>
             <div class="project__links">
               <a class="chip" href="https://doubletaker.app/" target="_blank" rel="noopener noreferrer">
                 <svg class="icon icon--stroke" aria-hidden="true" focusable="false"><use href="#icon-globe"/></svg>
                 Website<span class="sr-only"> (opens in a new tab)</span>
               </a>
-              <a class="chip" href="https://doubletaker.app/download/" target="_blank" rel="noopener noreferrer">
+              <a class="chip chip--primary" href="https://doubletaker.app/download/" target="_blank" rel="noopener noreferrer">
                 <svg class="icon icon--stroke" aria-hidden="true" focusable="false"><use href="#icon-arrow-down"/></svg>
                 Download<span class="sr-only"> (opens in a new tab)</span>
               </a>
