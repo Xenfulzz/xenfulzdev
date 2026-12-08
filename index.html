@@ -5,25 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
   <title>Xenfulz</title>
-  <meta name="description" content="Xenfulz — creator of Build A RC on Roblox. Spin for parts, build your own RC cars and explore 11 biomes. Play free now.">
+  <meta name="description" content="Xenfulz — YouTube, TikTok, Discord and more.">
   <meta name="theme-color" content="#191919">
   <meta name="color-scheme" content="dark">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Xenfulz — play Build A RC on Roblox">
-  <meta property="og:description" content="Spin for parts, build your own RC cars and race through 11 biomes. Free on Roblox.">
-  <meta property="og:image" content="https://xenfulz.dev/buildarc.jpg">
+  <meta property="og:title" content="Xenfulz">
+  <meta property="og:description" content="Just doing my thing on the internet.">
+  <meta property="og:image" content="https://xenfulz.dev/profile.png">
   <meta property="og:url" content="https://xenfulz.dev/">
 
   <!-- Uses your profile picture as the tab icon. -->
-  <link rel="icon" type="image/png" href="profile.png?v=d8e42841">
+  <link rel="icon" type="image/png" href="profile.png?v=bubble1">
 
   <!-- Inter (falls back to the system font if offline) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
 
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=9">
   <script src="script.js?v=3" defer></script>
 </head>
 
@@ -35,11 +35,11 @@
     --------------------------------------------------------------------------
     * Main buttons (YouTube, TikTok, Discord, More) .. the "actions" nav below
     * "More" menu links ............................. the "menu-list" below
+    * Projects (small cards) ......................... search for "PROJECTS"
     * GitHub URL (placeholder) ...................... search for "GITHUB PLACEHOLDER"
-    * Build A RC (red button + game section) ........ search for "BUILD A RC"
     * Add a More link: copy any list item in the More menu, then change the href,
       the title, the meta line and the icon (use href="#icon-...").
-    * Pictures: "profile.png" and "buildarc.jpg" sit next to this file.
+    * Pictures: "profile.png" and "doubletake.webp" sit next to this file.
       profile.png is the Discord profile picture (synced daily by .github/workflows);
       the glow / accent colour is set by hand as --accent in style.css.
     ==========================================================================
@@ -72,10 +72,36 @@
 
       <div class="profile-card">
 
-        <!-- Profile picture: "profile.png" next to this file (Discord profile picture). -->
-        <div class="avatar" data-fallback>
-          <img class="avatar__img" src="profile.png?v=d8e42841" alt="Xenfulz profile picture" width="500" height="500" decoding="async" fetchpriority="high">
-          <span class="avatar__fallback" aria-hidden="true">X</span>
+        <!-- Profile picture: "profile.png" next to this file, with a drawn decoration around it. -->
+        <div class="avatar-wrap">
+          <div class="avatar" data-fallback>
+            <img class="avatar__img" src="profile.png?v=bubble1" alt="Xenfulz profile picture" width="512" height="512" decoding="async" fetchpriority="high">
+            <span class="avatar__fallback" aria-hidden="true">X</span>
+          </div>
+
+          <!-- Decoration: scribbled red rings, an anger mark and a "!" bubble -->
+          <svg class="avatar-decor" viewBox="0 0 140 140" aria-hidden="true" focusable="false">
+            <g class="avatar-decor__rings" fill="none" stroke-linecap="round">
+              <circle cx="70" cy="70" r="54.5" stroke="#b3141a" stroke-width="3.2" stroke-dasharray="62 7 34 11 88 6 40 9"/>
+              <circle cx="71" cy="69" r="57.5" stroke="#ff3d3d" stroke-width="1.6" stroke-dasharray="44 15 70 9 26 18 60 12"/>
+              <circle cx="69" cy="71.5" r="52" stroke="#7d0c10" stroke-width="2.2" stroke-dasharray="26 11 52 20 80 9"/>
+              <circle cx="70.5" cy="70.5" r="60.5" stroke="#e0242b" stroke-width="1" stroke-dasharray="14 26 30 40 10 30"/>
+              <path d="M19 52 q-3 9 -2 18 M121 86 q2 -8 1 -16 M46 124 q10 4 22 4 M94 16 q-9 -3 -19 -3" stroke="#ff4a4a" stroke-width="1.4"/>
+            </g>
+
+            <g class="avatar-decor__anger">
+              <circle cx="113" cy="27" r="15.5" fill="#2b2d31" stroke="#1a1b1e" stroke-width="1.5"/>
+              <path d="M106.5 24.5 Q111 24.5 111 20 M115 20 Q115 24.5 119.5 24.5 M119.5 29.5 Q115 29.5 115 34 M111 34 Q111 29.5 106.5 29.5" fill="none" stroke="#f0262d" stroke-width="3.2" stroke-linecap="round"/>
+            </g>
+
+            <g class="avatar-decor__alert">
+              <path d="M31 104 L39 99 L35 108 Z" fill="#fff" stroke="#111" stroke-width="1.4" stroke-linejoin="round"/>
+              <circle cx="26" cy="113" r="11" fill="#fff" stroke="#111" stroke-width="1.6"/>
+              <path d="M31 104.5 L35.5 106.5" stroke="#fff" stroke-width="2.2"/>
+              <path d="M26 107 V113.5" stroke="#111" stroke-width="3.4" stroke-linecap="round"/>
+              <circle cx="26" cy="118.4" r="1.9" fill="#111"/>
+            </g>
+          </svg>
         </div>
 
         <div class="profile-info">
@@ -90,7 +116,7 @@
               <span class="btn__label">YouTube<span class="sr-only"> (opens in a new tab)</span></span>
             </a>
 
-            <a class="btn" href="https://www.tiktok.com/@.xenfulz" target="_blank" rel="noopener noreferrer">
+            <a class="btn" href="https://www.tiktok.com/@xenfulzdev" target="_blank" rel="noopener noreferrer">
               <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-tiktok"/></svg>
               <span class="btn__label">TikTok<span class="sr-only"> (opens in a new tab)</span></span>
             </a>
@@ -153,112 +179,45 @@
             </div>
 
           </nav>
-
-          <!-- BUILD A RC: big red button under the socials -->
-          <a class="game-cta" href="https://www.roblox.com/games/90534073751351/Build-A-RC" target="_blank" rel="noopener noreferrer">
-            <img class="game-cta__img" src="buildarc.jpg" alt="" width="48" height="48" decoding="async">
-            <span class="game-cta__text">
-              <span class="game-cta__eyebrow">My Roblox game · Out now</span>
-              <span class="game-cta__title">Play Build A RC</span>
-            </span>
-            <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-play"/></svg>
-            <span class="sr-only"> (opens Roblox in a new tab)</span>
-          </a>
         </div>
       </div>
 
-      <!-- BUILD A RC: big poster beside the card (wide screens only) -->
-      <a class="hero-poster" href="https://www.roblox.com/games/90534073751351/Build-A-RC" target="_blank" rel="noopener noreferrer" aria-label="Play Build A RC on Roblox (opens in a new tab)">
-        <span class="hero-poster__art">
-          <img src="buildarc.jpg" alt="" width="720" height="720" decoding="async">
-          <span class="game-badge">Out now</span>
-        </span>
-        <span class="hero-poster__caption">
-          <span class="hero-poster__title">Build A RC</span>
-          <span class="hero-poster__play">
-            <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-play"/></svg>
-            Play free on Roblox
-          </span>
-        </span>
-      </a>
-
       <!-- Scroll indicator -->
-      <a class="scroll-hint" href="#build-a-rc" data-scroll>
-        <span>See Build A RC</span>
+      <a class="scroll-hint" href="#projects" data-scroll>
+        <span>See my projects</span>
         <svg class="icon icon--stroke scroll-hint__arrow" aria-hidden="true" focusable="false"><use href="#icon-arrow-down"/></svg>
       </a>
     </section>
 
-    <!-- ============================ BUILD A RC ============================ -->
-    <section class="game" id="build-a-rc" tabindex="-1" aria-labelledby="game-title">
+    <!-- ============================= PROJECTS =============================
+         To add a project: copy one <li class="project"> ... </li> block,
+         then change the icon, name, description and links. -->
+    <section class="projects" id="projects" tabindex="-1" aria-labelledby="projects-title">
 
-      <div class="game-card">
-        <div class="game-art">
-          <img src="buildarc.jpg" alt="Build A RC: a Roblox character screwing together a red and black RC car" width="720" height="720" loading="lazy" decoding="async">
-          <span class="game-badge">Out now</span>
-        </div>
+      <h2 class="section-title" id="projects-title">Projects</h2>
 
-        <div class="game-body">
-          <p class="game-eyebrow">
-            <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-roblox"/></svg>
-            A Roblox game by Xenfulz Games
-          </p>
-          <h2 class="game-title" id="game-title">Build A RC</h2>
-          <p class="game-pitch">Spin for parts, build your own RC cars and let them earn MPH every second. Then go further: steal eggs from giant robot bosses, hatch rare pets and push through 11 biomes all the way to Celestial Heaven.</p>
+      <ul class="project-grid">
 
-          <div class="game-ctas">
-            <a class="btn btn--play" href="https://www.roblox.com/games/90534073751351/Build-A-RC" target="_blank" rel="noopener noreferrer">
-              <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-play"/></svg>
-              <span>Play free on Roblox<span class="sr-only"> (opens in a new tab)</span></span>
-            </a>
-            <a class="btn btn--ghost" href="https://www.roblox.com/groups/76757821" target="_blank" rel="noopener noreferrer">
-              <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-roblox"/></svg>
-              <span>Join the group<span class="sr-only"> (opens in a new tab)</span></span>
-            </a>
+        <!-- DOUBLETAKE -->
+        <li class="project">
+          <span class="project__icon" aria-hidden="true"><img src="doubletake.webp" alt="" width="1536" height="1024" decoding="async"></span>
+          <div class="project__body">
+            <h3 class="project__name">DoubleTake</h3>
+            <p class="project__desc">A Chrome extension that puts you and a friend on one camera for OmeTV.</p>
+            <div class="project__links">
+              <a class="chip" href="https://doubletaker.app/" target="_blank" rel="noopener noreferrer">
+                <svg class="icon icon--stroke" aria-hidden="true" focusable="false"><use href="#icon-globe"/></svg>
+                Website<span class="sr-only"> (opens in a new tab)</span>
+              </a>
+              <a class="chip" href="https://doubletaker.app/download/" target="_blank" rel="noopener noreferrer">
+                <svg class="icon icon--stroke" aria-hidden="true" focusable="false"><use href="#icon-arrow-down"/></svg>
+                Download<span class="sr-only"> (opens in a new tab)</span>
+              </a>
+            </div>
           </div>
+        </li>
 
-          <ul class="game-facts">
-            <li><strong>11</strong> biomes</li>
-            <li><strong>Free</strong> to play</li>
-            <li>PC, mobile &amp; tablet</li>
-          </ul>
-        </div>
-      </div>
-
-      <ul class="feature-grid" aria-label="What you do in Build A RC">
-        <li class="feature">
-          <span class="feature__icon" aria-hidden="true">🎰</span>
-          <div><h3 class="feature__title">Spin for parts</h3><p class="feature__text">Pull the lever and see what drops.</p></div>
-        </li>
-        <li class="feature">
-          <span class="feature__icon" aria-hidden="true">🔧</span>
-          <div><h3 class="feature__title">Build your RC</h3><p class="feature__text">Bolt your parts into your own cars.</p></div>
-        </li>
-        <li class="feature">
-          <span class="feature__icon" aria-hidden="true">💰</span>
-          <div><h3 class="feature__title">Earn MPH</h3><p class="feature__text">Your cars earn for you every second.</p></div>
-        </li>
-        <li class="feature">
-          <span class="feature__icon" aria-hidden="true">🥚</span>
-          <div><h3 class="feature__title">Rob robot bosses</h3><p class="feature__text">Steal eggs from giant robots.</p></div>
-        </li>
-        <li class="feature">
-          <span class="feature__icon" aria-hidden="true">🐣</span>
-          <div><h3 class="feature__title">Hatch rare pets</h3><p class="feature__text">Collect pets and mutations.</p></div>
-        </li>
-        <li class="feature">
-          <span class="feature__icon" aria-hidden="true">🌈</span>
-          <div><h3 class="feature__title">Chase Ultra Rainbow</h3><p class="feature__text">The rarest parts, pets and mutations.</p></div>
-        </li>
       </ul>
-
-      <div class="game-finale">
-        <p class="game-finale__title">Your first RC is one spin away.</p>
-        <a class="btn btn--play btn--big" href="https://www.roblox.com/games/90534073751351/Build-A-RC" target="_blank" rel="noopener noreferrer">
-          <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-play"/></svg>
-          <span>Play Build A RC<span class="sr-only"> (opens in a new tab)</span></span>
-        </a>
-      </div>
 
       <a class="back-to-top" href="#top" data-scroll>
         <svg class="icon icon--stroke" aria-hidden="true" focusable="false"><use href="#icon-arrow-up"/></svg>
