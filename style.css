@@ -1002,6 +1002,25 @@ ul {
   }
 }
 
+/* square artwork (e.g. a game thumbnail): fill the tile instead of zooming a logo */
+.project__icon--photo img {
+  object-fit: cover;
+  transform: none;
+  filter: none;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .project:hover .project__icon--photo img {
+    transform: scale(1.12) rotate(-4deg);
+  }
+}
+
+.project__art--photo {
+  filter: grayscale(1) contrast(1.2);
+  width: 11rem;
+  border-radius: 24px;
+}
+
 .project__body {
   min-width: 0;
 }

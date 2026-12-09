@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
 
-  <link rel="stylesheet" href="style.css?v=11">
+  <link rel="stylesheet" href="style.css?v=13">
   <script src="script.js?v=3" defer></script>
 </head>
 
@@ -39,7 +39,7 @@
     * GitHub URL (placeholder) ...................... search for "GITHUB PLACEHOLDER"
     * Add a More link: copy any list item in the More menu, then change the href,
       the title, the meta line and the icon (use href="#icon-...").
-    * Pictures: "profile.png" and "doubletake.webp" sit next to this file.
+    * Pictures: "profile.png", "doubletake.webp" and "buildarc.jpg" sit next to this file.
       profile.png is the Discord profile picture (synced daily by .github/workflows);
       the glow / accent colour is set by hand as --accent in style.css.
     ==========================================================================
@@ -198,6 +198,30 @@
       <h2 class="section-title" id="projects-title">Projects</h2>
 
       <ul class="project-grid">
+
+        <!-- BUILD A RC -->
+        <li class="project">
+          <img class="project__art project__art--photo" src="buildarc.jpg" alt="" width="720" height="720" decoding="async">
+          <span class="project__icon project__icon--photo" aria-hidden="true"><img src="buildarc.jpg" alt="" width="720" height="720" decoding="async"></span>
+          <div class="project__body">
+            <div class="project__head">
+              <h3 class="project__name">Build A RC</h3>
+              <span class="project__tag">Roblox game</span>
+            </div>
+            <p class="project__desc">Spin for parts, build your own RC cars, rob robot bosses for eggs and hatch rare pets across 11 biomes.</p>
+            <p class="project__meta"><span>Free to play</span><span>11 biomes</span><span>PC, mobile &amp; tablet</span></p>
+            <div class="project__links">
+              <a class="chip" href="https://www.roblox.com/groups/76757821" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-roblox"/></svg>
+                Group<span class="sr-only"> (opens in a new tab)</span>
+              </a>
+              <a class="chip chip--primary" href="https://www.roblox.com/games/90534073751351/Build-A-RC" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-play"/></svg>
+                Play<span class="sr-only"> (opens in a new tab)</span>
+              </a>
+            </div>
+          </div>
+        </li>
 
         <!-- DOUBLETAKE -->
         <li class="project">
