@@ -6,6 +6,7 @@
    4. "More" popover
    5. Smooth in-page scrolling
    6. Footer year
+   7. Live Roblox player counts
    ========================================================================== */
 (() => {
   'use strict';
@@ -356,6 +357,48 @@
   }
 
 
+  /* 7. LIVE ROBLOX PLAYER COUNTS
+     Any element with data-live-ccu="<universe ID>" shows how many people are
+     playing that game right now. Roblox's own API doesn't allow requests from
+     other websites, so this reads the same data through RoProxy, a public
+     mirror of it. If the count can't be loaded the badge simply stays hidden. */
+  const LIVE_CCU_API = 'https://games.roproxy.com/v1/games?universeIds=';
+  const LIVE_CCU_REFRESH_MS = 60 * 1000;
+
+  function initLiveCounts() {
+    const badges = Array.from(document.querySelectorAll('[data-live-ccu]'));
+    if (!badges.length || !window.fetch) return;
+
+    const ids = [...new Set(badges.map((el) => el.dataset.liveCcu))];
+    const formatter = new Intl.NumberFormat('en-GB');
+
+    async function update() {
+      if (document.hidden) return; // don't poll from a background tab
+      try {
+        const response = await fetch(LIVE_CCU_API + ids.join(','), { cache: 'no-store' });
+        if (!response.ok) throw new Error(String(response.status));
+        const { data } = await response.json();
+        const playing = new Map(data.map((game) => [String(game.id), game.playing]));
+
+        badges.forEach((badge) => {
+          const count = playing.get(badge.dataset.liveCcu);
+          if (typeof count !== 'number') return;
+          badge.querySelector('[data-live-ccu-value]').textContent = formatter.format(count);
+          badge.title = 'Live: people playing right now';
+          badge.hidden = false;
+        });
+      } catch (error) {
+        /* network or API problem: keep the last count, or stay hidden */
+      }
+    }
+
+    update();
+    setInterval(update, LIVE_CCU_REFRESH_MS);
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden) update();
+    });
+  }
+
   function init() {
     initImageFallbacks();
     initAccentColour();
@@ -363,6 +406,7 @@
     initMoreMenu();
     initSmoothScroll();
     initYear();
+    initLiveCounts();
   }
 
   if (document.readyState === 'loading') {
