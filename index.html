@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
 
-  <link rel="stylesheet" href="style.css?v=15">
+  <link rel="stylesheet" href="style.css?v=16">
   <script src="script.js?v=4" defer></script>
 </head>
 
@@ -56,6 +56,7 @@
     <symbol id="icon-play" viewBox="0 0 24 24"><path d="M7 4.5v15a1 1 0 0 0 1.52.85l12-7.5a1 1 0 0 0 0-1.7l-12-7.5A1 1 0 0 0 7 4.5Z"/></symbol>
     <symbol id="icon-more" viewBox="0 0 24 24"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></symbol>
     <!-- stroke icons (use with class="icon icon--stroke") -->
+    <symbol id="icon-pin" viewBox="0 0 24 24"><path d="M12 17v5"/><path d="M8 3h8l-1 7 3 4v3H6v-3l3-4z"/></symbol>
     <symbol id="icon-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
     <symbol id="icon-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
     <symbol id="icon-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol>
@@ -199,6 +200,27 @@
 
       <ul class="project-grid">
 
+        <!-- JUNGLEON (pinned: kept first, with the Pinned badge) -->
+        <li class="project">
+          <img class="project__art project__art--photo" src="jungleon.svg" alt="" width="512" height="512" decoding="async">
+          <span class="project__icon project__icon--photo" aria-hidden="true"><img src="jungleon.svg" alt="" width="512" height="512" decoding="async"></span>
+          <div class="project__body">
+            <div class="project__head">
+              <h3 class="project__name">Jungleon</h3>
+              <span class="project__pin"><svg class="icon icon--stroke" aria-hidden="true" focusable="false"><use href="#icon-pin"/></svg>Pinned</span>
+              <span class="project__tag">Browser game</span>
+            </div>
+            <p class="project__desc">A daily trivia game: seven categories, 25 seconds each, name everything you can.</p>
+            <p class="project__meta"><span>New challenge daily</span><span>Unlimited mode</span><span>Ranks</span></p>
+            <div class="project__links">
+              <a class="chip chip--primary" href="http://jungleon.xyz/" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-play"/></svg>
+                Play<span class="sr-only"> (opens in a new tab)</span>
+              </a>
+            </div>
+          </div>
+        </li>
+
         <!-- BUILD A RC -->
         <li class="project">
           <img class="project__art project__art--photo" src="buildarc.webp" alt="" width="1254" height="1254" decoding="async">
@@ -265,26 +287,6 @@
             <p class="project__meta"><span>New puzzle daily</span><span>Practice mode</span><span>Journey mode</span></p>
             <div class="project__links">
               <a class="chip chip--primary" href="https://thewrongway.fun/" target="_blank" rel="noopener noreferrer">
-                <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-play"/></svg>
-                Play<span class="sr-only"> (opens in a new tab)</span>
-              </a>
-            </div>
-          </div>
-        </li>
-
-        <!-- JUNGLEON -->
-        <li class="project">
-          <img class="project__art project__art--photo" src="jungleon.svg" alt="" width="512" height="512" decoding="async">
-          <span class="project__icon project__icon--photo" aria-hidden="true"><img src="jungleon.svg" alt="" width="512" height="512" decoding="async"></span>
-          <div class="project__body">
-            <div class="project__head">
-              <h3 class="project__name">Jungleon</h3>
-              <span class="project__tag">Browser game</span>
-            </div>
-            <p class="project__desc">A daily trivia game: seven categories, 25 seconds each, name everything you can.</p>
-            <p class="project__meta"><span>New challenge daily</span><span>Unlimited mode</span><span>Ranks</span></p>
-            <div class="project__links">
-              <a class="chip chip--primary" href="http://jungleon.xyz/" target="_blank" rel="noopener noreferrer">
                 <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-play"/></svg>
                 Play<span class="sr-only"> (opens in a new tab)</span>
               </a>
